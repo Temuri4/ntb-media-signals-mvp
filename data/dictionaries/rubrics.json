@@ -1,0 +1,22 @@
+[
+  {
+    "id": "reg_support",
+    "title": "Меры поддержки",
+    "slug": "reg-support"
+  },
+  {
+    "id": "transport",
+    "title": "Транспорт и логистика",
+    "slug": "transport"
+  },
+  {
+    "id": "foresight",
+    "title": "Форсайт и методология",
+    "slug": "foresight"
+  },
+  {
+    "id": "healthcare",
+    "title": "Здравоохранение",
+    "slug": "healthcare"
+  }
+]

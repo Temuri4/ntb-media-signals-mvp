@@ -1,0 +1,19 @@
+{
+  "types": [
+    "signal",
+    "doc",
+    "case",
+    "visual",
+    "retro"
+  ],
+  "topics": [
+    "subsidy",
+    "railway",
+    "procurement",
+    "electronics",
+    "pharma",
+    "logistics",
+    "methodology",
+    "resilience"
+  ]
+}
